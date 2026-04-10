@@ -1,0 +1,17 @@
+ DAY 3 : CLEANING A MESSY DATASET
+         HOW TO FIX THE PROBLEM
+
+1. TO REMOVE BLANK ROWS
+     FIX:Used "Remove Rows" - "remove blank rows in power query to delete empty rows.
+
+2. TO REMOVE DUPLICATE ROWS
+    FIX:Selected all columns and used "remove duplicates" to eliminate repeated entries.
+
+3.TO CORRECT THE WRONG DATATYPE
+    FIX: Change the column datatype to whole number and replace the text value.
+
+4.TO REMOVE THE MISSING VALUES
+    FIX: Replace null/blank values in the columnwith numbers or text using replace values.
+
+5.TO REMOVE INCONSISTENT TEXT
+    FIX: Use "Transform" - capitalize each word to make all names in the selected column consistent.
